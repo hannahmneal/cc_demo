@@ -3,7 +3,7 @@
 A fun little project I'm working on.
 
 Live at: https://cc-demo.redqueen.run
-
+*Alas, you will have to wait a few seconds: I am exclusively using free service tiers.*
 
 ## TLDR; Deployment Architecture (Backend)
 
